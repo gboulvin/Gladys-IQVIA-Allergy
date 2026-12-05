@@ -31,8 +31,8 @@ asthmaforecast.com, flustar.com) — no account, no API key — through the same
 endpoints as the open-source [`pyiqvia`](https://github.com/bachya/pyiqvia)
 library used by Home Assistant. This project is not affiliated with IQVIA.
 
-Requires **Gladys 5.1.0 or later** (scene triggers, scene actions and
-widgets).
+Requires **Gladys 5.3.0 or later** (catalog countries, scene triggers,
+scene actions and widgets).
 
 ## Configuration
 
