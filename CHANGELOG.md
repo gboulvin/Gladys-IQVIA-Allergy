@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-05
+
 ### Changed
 
 - Declared for the United States only (`countries: ["US"]`): the Gladys catalog
@@ -38,5 +40,6 @@ the notes of the version's GitHub Release.
 - English, French, German and Spanish texts (manifest, messages, widget and
   documentation).
 
-[Unreleased]: https://github.com/gboulvin/Gladys-IQVIA-Allergy/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/gboulvin/Gladys-IQVIA-Allergy/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/Gladys-IQVIA-Allergy/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/gboulvin/Gladys-IQVIA-Allergy/releases/tag/v1.0.0
